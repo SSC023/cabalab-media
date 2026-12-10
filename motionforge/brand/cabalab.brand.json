@@ -1,0 +1,73 @@
+{
+  "$schema": "motionforge/brand@1",
+  "name": "Cabalab",
+  "kind": "sports-analysis media",
+  "colors": {
+    "bg":           { "hex": "#0A0F0D", "name": "Noche",   "use": "default dark ground for every scene" },
+    "surface":      { "hex": "#111815", "name": "Grafito", "use": "cards, chat bubbles, phone frames" },
+    "ink":          { "hex": "#F1F3EE", "name": "Tiza",    "use": "headlines and body text" },
+    "accent":       { "hex": "#22E58B", "name": "Verde",   "use": "the one word, number or CTA the scene is about" },
+    "accent_2":     { "hex": "#FFB547", "name": "Ámbar",   "use": "'DATOS DE EJEMPLO' badge and second highlight only" },
+    "muted":        { "hex": "#8FA39A", "name": "Niebla",  "use": "eyebrow labels, legal line, secondary text" },
+    "line":         { "hex": "#1E2A25", "name": "Línea",   "use": "dividers, card borders" },
+    "bg_light":     { "hex": "#F1F3EE", "name": "Tiza",    "use": "rare light scenes" },
+    "ink_on_light": { "hex": "#0A0F0D", "name": "Noche",   "use": "text on light scenes" }
+  },
+  "gradients": [
+    { "name": "glow", "stops": ["#22E58B", "#0A0F0D"], "angle": 180, "use": "soft radial glow behind the focal element only" }
+  ],
+  "ground": {
+    "dark": "flat Noche with a soft green radial glow top-right and a faint 60px grid",
+    "light": "not used",
+    "never": ["full-frame bright gradients", "casino imagery (chips, slots, roulette)", "money piles or cash"]
+  },
+  "fonts": {
+    "display": { "family": "Outfit", "weights": [600, 800], "license": "OFL-1.1", "subsets": ["latin", "latin-ext"], "files": [], "fallback": "Inter, sans-serif", "usage": "headlines, tight tracking (-0.02em)" },
+    "body":    { "family": "Inter", "weights": [400, 600], "license": "OFL-1.1", "subsets": ["latin", "latin-ext"], "files": [], "fallback": "system-ui, sans-serif", "usage": "body, captions, chat text" },
+    "mono":    { "family": "JetBrains Mono", "weights": [500], "license": "OFL-1.1", "subsets": ["latin"], "files": [], "fallback": "monospace", "usage": "numbers in odds cards only" }
+  },
+  "logo": {
+    "primary_on_dark": "cabalab/logo-on-dark.svg",
+    "primary_on_light": "cabalab/logo-on-dark.svg",
+    "icon": "cabalab/icon.svg",
+    "min_width_px": 220,
+    "clearspace": "half the logo height on every side"
+  },
+  "mascots": {
+    "allowed": ["cabalab/caba-guino.svg", "cabalab/caba-segura.svg"],
+    "never": ["caba-analiza (serious face)", "caba-perdimos", "any other face"]
+  },
+  "watermark": { "file": "cabalab/icon.svg", "corner": "top-right", "size_px": 72, "margin_px": 56, "opacity": 0.4, "from_s": 0, "hide_during": ["outro"] },
+  "outro": {
+    "duration_s": 2.5,
+    "layout": "logo-on-dark centered at y 700, green pill with the site at y 1000, CTA line at y 1150, legal line at y 1700",
+    "handle": "@cabalab.co",
+    "site": "cabalab.co",
+    "cta": { "es": "Las jugadas de hoy, gratis en cabalab.co" },
+    "legal": { "es": "+18 · Jugá con responsabilidad · Cabalab no recibe apuestas" },
+    "icons": []
+  },
+  "captions": { "font": "body", "weight": 600, "size_px": 54, "active_word": "accent", "zone_y": [1150, 1500], "stroke": "2px rgba(0,0,0,0.55)" },
+  "voice": {
+    "register": "voseo rioplatense / latino neutro (vos, tenés, jugá)",
+    "tone": ["directo", "con calle", "humor de adultos", "sin sermón"],
+    "audience": "hombres 20–38 de LatAm hispanohablante (Paraguay y Colombia), +18",
+    "goal": "clics a cabalab.co y a la demo gratis de cabalab.co/herramientas",
+    "cta": "una sola acción por pieza: ver las jugadas de hoy o probar la demo gratis",
+    "words_prefer": ["ventaja real", "comisión oculta de la casa", "tu presupuesto", "cuánto poner", "gratis"],
+    "words_avoid": ["segura", "fija", "garantizada", "100%", "sin riesgo", "plata fácil", "inversión", "recuperar pérdidas", "Kelly", "devig", "overround", "sharp", "+EV", "EV", "edge", "Poisson", "Dixon-Coles", "drawdown", "bankroll (salvo Bankroll OS)", "revoluciona", "dossier", "scorecard"]
+  },
+  "do": [
+    "+18 legal line visible on every video (small, bottom, inside safe area).",
+    "Only well-known teams (Real Madrid, Barcelona, Man City, Liverpool, Lakers, Celtics).",
+    "Mark illustrative numbers with a 'DATOS DE EJEMPLO' badge in accent_2.",
+    "Always positive framing: data and advantage, never losses."
+  ],
+  "dont": [
+    "No promises of winnings, no losses, no bad streaks, no /historial, no hit-rate %.",
+    "No betting-operator names or logos, no affiliate links, no club crests, no real players' faces.",
+    "Never mention or target Brazil.",
+    "No casino imagery, no cash, nothing that looks aimed at minors.",
+    "Watermark never bottom-right (platform buttons)."
+  ]
+}
