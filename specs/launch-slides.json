@@ -1,0 +1,166 @@
+[
+ {
+  "out": "media/2026-12-11/intro-1.jpg",
+  "kicker": "Esto es Cabalab",
+  "title": "Menos cábala.\n[[Más datos.]]",
+  "body": "Lo que la casa no te dice, explicado simple y gratis.",
+  "mascot": "guino",
+  "mascot_size": 340,
+  "page": "1/5"
+ },
+ {
+  "out": "media/2026-12-11/intro-2.jpg",
+  "kicker": "Gratis, todos los días",
+  "title": "Las jugadas\ndel día",
+  "body": "Fútbol top y NBA analizados con números. Si la cuota paga de más, te lo marcamos. Si no, también.",
+  "page": "2/5",
+  "mascot": "segura",
+  "mascot_size": 260
+ },
+ {
+  "out": "media/2026-12-11/intro-3.jpg",
+  "kicker": "Polymarket en español",
+  "title": "Sí, No\no [[Pasar]]",
+  "body": "Elecciones, cripto, deportes y lo que se te ocurra. Te decimos qué mercado tiene sentido y cuál es puro ruido.",
+  "page": "3/5"
+ },
+ {
+  "out": "media/2026-12-11/intro-4.jpg",
+  "kicker": "Cabalab Pro",
+  "title": "Tu IA mira la cuota [[por vos.]]",
+  "body": "Le sacás foto a la cuota y te dice si el precio está bien, en qué casa cobrás más y cuánto jugar.",
+  "big": "$29",
+  "strike": "$34",
+  "big_label": "Pro Bundle · precio de lanzamiento hasta el 31/12",
+  "page": "4/5"
+ },
+ {
+  "out": "media/2026-12-11/intro-5.jpg",
+  "kicker": "¿Arrancamos?",
+  "title": "Seguinos y\nactivá la [[campanita]]",
+  "body": "Cada mañana, la jugada más fuerte del día. Las demás, gratis en la web.",
+  "cta": "cabalab.co · link en la bio",
+  "mascot": "guino",
+  "mascot_size": 200,
+  "page": "5/5"
+ },
+ {
+  "out": "media/2026-12-11/pro-1.jpg",
+  "kicker": "Nuevo · Pro Bundle v2",
+  "title": "Cada partido sin mirar el precio, la casa se queda con [[un poco más.]]",
+  "title_size": 84,
+  "big": "$29",
+  "strike": "$34",
+  "big_label": "Lanzamiento hasta el 31 de diciembre",
+  "page": "1/6"
+ },
+ {
+  "out": "media/2026-12-11/pro-2.jpg",
+  "kicker": "1 · Escáner por foto",
+  "title": "Foto +\n[[¿Va?]]",
+  "body": "Le mandás la captura de tu cuota a tu IA y te dice qué chances le da la casa y cuánto se queda de comisión.",
+  "page": "2/6",
+  "mascot": "segura",
+  "mascot_size": 240
+ },
+ {
+  "out": "media/2026-12-11/pro-3.jpg",
+  "kicker": "2 · Comparador de casas",
+  "title": "¿Cuál\n[[paga más?]]",
+  "body": "Mismo partido, dos casas. Con $10 a Barcelona:",
+  "rows": [
+   [
+    "Casa A · 2.10",
+    "$21,00"
+   ],
+   [
+    "Casa B · 2.20",
+    "$22,00",
+    true
+   ]
+  ],
+  "demo": true
+ },
+ {
+  "out": "media/2026-12-11/pro-4.jpg",
+  "kicker": "3 · Anotador + tablero",
+  "title": "\"La jugué\"\ny [[listo.]]",
+  "body": "Anota tu apuesta, actualiza tu banca y con \"¿Cómo vengo?\" te arma el tablero con tus números reales.",
+  "page": "4/6",
+  "mascot": "guino",
+  "mascot_size": 240
+ },
+ {
+  "out": "media/2026-12-11/pro-5.jpg",
+  "kicker": "4 · Modo frío",
+  "title": "Te frena\n[[en caliente.]]",
+  "body": "Perdiste dos seguidas y querés subir el monto. Tu IA te para antes de la peor decisión del mes.",
+  "page": "5/6"
+ },
+ {
+  "out": "media/2026-12-11/pro-6.jpg",
+  "kicker": "Pro Bundle v2",
+  "title": "6 skills + método\n+ [[planilla]]",
+  "body": "Para Claude, ChatGPT y Gemini. Se instala en 1 minuto. Pago único.",
+  "big": "$29",
+  "strike": "$34",
+  "big_label": "Precio de lanzamiento hasta el 31/12.",
+  "cta": "Link en la bio",
+  "page": "6/6"
+ },
+ {
+  "out": "media/2026-12-11/comparar-1.jpg",
+  "kicker": "Lo que casi nadie hace",
+  "title": "La misma apuesta no paga lo mismo [[en todas las casas.]]",
+  "title_size": 86,
+  "page": "1/4",
+  "mascot": "segura",
+  "mascot_size": 280
+ },
+ {
+  "out": "media/2026-12-11/comparar-2.jpg",
+  "kicker": "Mismo partido, misma selección",
+  "title": "Barcelona\nvs. City",
+  "rows": [
+   [
+    "Casa A",
+    "2.10"
+   ],
+   [
+    "Casa B",
+    "2.20",
+    true
+   ]
+  ],
+  "demo": true
+ },
+ {
+  "out": "media/2026-12-11/comparar-3.jpg",
+  "kicker": "Hacé la cuenta",
+  "title": "Con $10:\n$21 o [[$22]]",
+  "body": "Un peso por apuesta parece nada. En diez apuestas ganadas al mes son $10 que se quedan en la casa equivocada, sin cambiar nada de lo que elegís.",
+  "demo": true
+ },
+ {
+  "out": "media/2026-12-11/comparar-4.jpg",
+  "kicker": "Tip de 30 segundos",
+  "title": "Antes de jugar, [[compará.]]",
+  "body": "Con Cabalab Pro le mandás las dos capturas a tu IA y te dice dónde cobrás más.",
+  "cta": "Link en la bio",
+  "page": "4/4",
+  "mascot": "guino",
+  "mascot_size": 240
+ },
+ {
+  "out": "media/2026-12-11/cuenta-regresiva.jpg",
+  "kicker": "Pro Bundle v2",
+  "title": "El precio de lanzamiento [[termina el 31/12.]]",
+  "title_size": 88,
+  "big": "$29",
+  "strike": "$34",
+  "big_label": "Después vuelve a $34. Pago único.",
+  "cta": "Link en la bio",
+  "mascot": "guino",
+  "mascot_size": 260
+ }
+]
